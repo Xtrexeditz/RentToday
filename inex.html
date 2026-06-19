@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentPulse</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background: #f0f2f5; padding-bottom: 30px; }
+        .row { display: flex; justify-content: space-between; align-items: center; }
+        
+        /* Header & Hero */
+        header { background: #1a365d; color: white; padding: 15px 5%; }
+        .hero { background: #2b6cb0; color: white; padding: 30px 5%; text-align: center; }
+        .hero input { padding: 10px; width: 250px; border: none; border-radius: 4px 0 0 4px; outline: none; }
+        .hero button { background: #319795; color: white; border: none; padding: 10px 15px; border-radius: 0 4px 4px 0; cursor: pointer; }
+
+        /* Grid & Cards */
+        .container { max-width: 1000px; margin: 20px auto; padding: 0 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 15px; }
+        .card { background: white; border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+        .card p { font-size: 13px; color: #666; margin: 5px 0 15px; }
+        
+        /* Button */
+        .btn { background: #2b6cb0; color: white; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <header class="row">
+        <h2>📦 RentPulse</h2>
+        <nav><a href="#" style="color:#fff; text-decoration:none;">Login</a></nav>
+    </header>
+
+    <section class="hero">
+        <h1 style="margin-bottom:10px;">Rent Gadgets Nearby</h1>
+        <div class="row" style="justify-content: center;">
+            <input type="text" placeholder="Search items...">
+            <button>Search</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <h3>Available For Rent</h3>
+        <main class="grid">
+            <div class="card">
+                <h3>Sony Camera</h3>
+                <p>Professional DSLR camera setup for weekend photography.</p>
+                <div class="row"><b>800/day</b><button class="btn">Rent</button></div>
+            </div>
+            <div class="card">
+                <h3>Power Drill</h3>
+                <p>Heavy hammer drill machine with complete bit set.</p>
+                <div class="row"><b>450/day</b><button class="btn">Rent</button></div>
+            </div>
+            <div class="card">
+                <h3>Camping Tent</h3>
+                <p>Waterproof 4-person outdoor trekking tent.</p>
+                <div class="row"><b>600/day</b><button class="btn">Rent</button></div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
